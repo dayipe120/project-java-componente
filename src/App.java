@@ -20,6 +20,10 @@ SistemaElectrico mySistemaElectrico = new SistemaElectrico (" 12V", "LED complet
 mySistemaElectrico.displayInfo();
 
 
+SistemaFrenos mySistemaFrenos = new SistemaFrenos (" delanteros y traseros", "discos ventilados y solidos", "Si cuenta Sistema Antibloqueo de Frenos", "buen estado");
+mySistemaFrenos.displayInfo();
+
+
 
 
         
