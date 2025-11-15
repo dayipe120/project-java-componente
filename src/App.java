@@ -10,6 +10,14 @@ public class App {
 myTransmision.displayInfo();
 
 
+ Chasis myChasis = new Chasis("monocasco", "4.12 metros", "1,250kg");
+myChasis.displayInfo();
+
+Neumatico myNeumatico = new Neumatico("michelin", "205/55 R16", " 44 PSI");
+myNeumatico.displayInfo();
+
+
+
 
         
     }
