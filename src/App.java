@@ -16,6 +16,9 @@ myChasis.displayInfo();
 Neumatico myNeumatico = new Neumatico("michelin", "205/55 R16", " 44 PSI");
 myNeumatico.displayInfo();
 
+SistemaElectrico mySistemaElectrico = new SistemaElectrico (" 12V", "LED completo", " parqueo, delanteros, traseros");
+mySistemaElectrico.displayInfo();
+
 
 
 
