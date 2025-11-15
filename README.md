@@ -1,18 +1,24 @@
-## Getting Started
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+car C:\Users\USUARIO\Documents\project-java-componentes\project-java-componentes>
+ & 'C:\Program Files\Java\jdk-21\bin\java.exe' '-XX:+ShowCodeDetailsInExceptionMessages' '-cp' 'C:\Users\USUARIO\Documents\project-java-componentes\project-java-componentes\bin' 'CarDemo'
+f6da2fbf2cCar Information:
+Make: Renault
+Model: Kardian
+Year: 2025
+PS C:\Users\USUARIO\Documents\project-java-componentes\project-java-componentes> 
 
-## Folder Structure
+![alt text](image.png)
 
-The workspace contains two folders by default, where:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+motor
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+![alt text](image-1.png)
+PS C:\Users\USUARIO\Documents\project-java-componentes\project-java-componentes>  & 'C:\Program Files\Java\jdk-21\bin\java.exe' '-XX:+ShowCodeDetailsInExceptionMessages' '-cp' 'C:\Users\USUARIO\Documents\project-java-componentes\project-java-componentes\bin' 'App'
+b06c20Hello, World!
+Motor Information:
+Tipo: 1.6SCe        
+Cilindrada: 1.598cm³
+Potencia: 115 CV    
+PS C:\Users\USUARIO\Documents\project-java-componentes\project-java-componentes> 
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
