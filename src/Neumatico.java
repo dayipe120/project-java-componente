@@ -15,5 +15,6 @@ public class Neumatico {
         System.out.println("Marca: " + marca);
         System.out.println("Tamaño: " + tamaño);
         System.out.println("Presion: " + presion);
+         System.out.println("------------------------");
     }
 }

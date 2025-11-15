@@ -15,5 +15,6 @@ public class Chasis {
         System.out.println("TipoChasis: " + tipoChasis);  // CORREGIDO
         System.out.println("Dimensiones: " + dimensiones);
         System.out.println("Peso: " + peso);
+         System.out.println("------------------------");
     }
 }

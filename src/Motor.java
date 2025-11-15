@@ -15,5 +15,6 @@ public class Motor {
         System.out.println("Tipo: " + tipo);
         System.out.println("Cilindrada: " + cilindrada);
         System.out.println("Potencia: " + potencia);
+         System.out.println("------------------------");
     }
 }

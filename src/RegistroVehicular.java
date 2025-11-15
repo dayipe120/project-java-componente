@@ -15,5 +15,6 @@ public class RegistroVehicular {
         System.out.println("Matricula: " + matricula);
         System.out.println("Propietario: " + propietario);
         System.out.println("Fecha de registro: " + fechaRegistro);
+         System.out.println("------------------------");
     }
 }

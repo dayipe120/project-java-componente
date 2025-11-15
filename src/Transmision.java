@@ -17,5 +17,6 @@ public class Transmision {
         System.out.println("tipoTrans: " + tipoTrans);
         System.out.println("marchas: " + marchas);
         System.out.println("traccion: " + traccion);
+         System.out.println("------------------------");
     }
 }

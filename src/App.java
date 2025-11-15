@@ -24,11 +24,11 @@ SistemaFrenos mySistemaFrenos = new SistemaFrenos (" delanteros y traseros", "di
 mySistemaFrenos.displayInfo();
 
 
-RegistroVehicular myRegistroVehicular = new RegistroVehicular ("ABC123", "Juan Pérez", "14/11/2025");
+RegistroVehicular myRegistroVehicular = new RegistroVehicular ("ABC123", "Juan Pérez", "12/02/2025");
 myRegistroVehicular.displayInfo();
 
-Mantenimiento myMantenimiento = new RegistroVehicular ("ABC123", "Juan Pérez", "14/11/2025");
-myRegistroVehicular.displayInfo();
+Mantenimiento myMantenimiento = new Mantenimiento ("12-11-2025", "mantenimiento preventivo", "cambio de aceite");
+myMantenimiento.displayInfo();
 
 
 

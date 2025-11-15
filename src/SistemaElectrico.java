@@ -15,6 +15,7 @@ public class SistemaElectrico {
         System.out.println("Bateria: " + bateria);
         System.out.println("Luces: " + luces);
         System.out.println("Sensores: " + sensores);
+         System.out.println("------------------------");
     }
 
      }

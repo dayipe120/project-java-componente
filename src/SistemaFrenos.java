@@ -18,6 +18,7 @@ public class SistemaFrenos {
         System.out.println("Discos: " + discos);
         System.out.println("ABS: " + ABS);
         System.out.println("Estado: " + estado);
+         System.out.println("------------------------");
     }
 
      }
