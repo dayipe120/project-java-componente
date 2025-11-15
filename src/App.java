@@ -31,6 +31,10 @@ Mantenimiento myMantenimiento = new Mantenimiento ("12-11-2025", "mantenimiento 
 myMantenimiento.displayInfo();
 
 
+Sensor mySensor = new Sensor ("crucero adaptativo (ACC)", "El tablero de instrumentos digital incluye medidor de temperatura del motor.", " Tiene alerta de presión de neumáticos (TPMS)");
+mySensor.displayInfo();
+
+
 
 
         
